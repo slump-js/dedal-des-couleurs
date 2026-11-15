@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js");</script>
+  <title>Les œuvres exposées : portraits, paysages, natures mortes | Dedal des Couleurs</title>
+  <meta name="description" content="Parcourez les œuvres exposées à la galerie Dedal des Couleurs à Paris : portraits, paysages, natures mortes et compositions de la mouvance expressionniste.">
+  <meta name="theme-color" content="#F3EEE4">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Dedal des Couleurs">
+  <meta property="og:title" content="Les œuvres exposées | Dedal des Couleurs">
+  <meta property="og:description" content="Portraits, paysages, natures mortes et compositions expressionnistes.">
+  <meta property="og:image" content="https://sabry.github.io/dedal-des-couleurs/images/partage-dedal.jpg">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body class="page-oeuvres">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="Dedal des Couleurs, retour à l'accueil">
+        <img src="../images/logo.svg" alt="" width="40" height="40">
+        <span class="brand-name">Dedal <em>des Couleurs</em></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-toggle-bars" aria-hidden="true"></span>
+        <span class="menu-toggle-label">Menu</span>
+      </button>
+      <nav class="main-nav" id="menu-principal" aria-label="Navigation principale">
+        <ul>
+          <li><a href="../index.html"><span class="nav-num" aria-hidden="true">01</span>Accueil</a></li>
+          <li><a href="galerie.html"><span class="nav-num" aria-hidden="true">02</span>La galerie</a></li>
+          <li><a href="oeuvres.html" aria-current="page"><span class="nav-num" aria-hidden="true">03</span>Les œuvres</a></li>
+          <li><a href="inscription.html" class="nav-cta"><span class="nav-num" aria-hidden="true">04</span>Inscription</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <header class="page-head">
+      <p class="page-num" aria-hidden="true">03</p>
+      <div class="page-head-text">
+        <p class="kicker">Catalogue</p>
+        <h1 class="page-title">Les œuvres exposées</h1>
+        <p class="page-lead">Une sélection de toiles présentées à la galerie. Choisissez une famille d'œuvres, agrandissez une toile, puis écrivez à la galerie pour connaître ses conditions d'acquisition.</p>
+        <p class="notice"><strong>Note :</strong> les visuels et cartels de cette page sont des illustrations créées pour la maquette. Ils seront remplacés par les photographies et informations réelles fournies par la galerie.</p>
+      </div>
+    </header>
+
+    <section class="catalogue section" aria-labelledby="titre-catalogue">
+      <h2 id="titre-catalogue" class="visually-hidden">Catalogue des œuvres</h2>
+      <div class="filters" role="group" aria-label="Filtrer les œuvres par famille" hidden>
+        <button type="button" class="filter" data-filter="toutes" aria-pressed="true">Toutes</button>
+        <button type="button" class="filter" data-filter="portraits" aria-pressed="false">Portraits</button>
+        <button type="button" class="filter" data-filter="paysages" aria-pressed="false">Paysages</button>
+        <button type="button" class="filter" data-filter="natures-mortes" aria-pressed="false">Natures mortes</button>
+        <button type="button" class="filter" data-filter="compositions" aria-pressed="false">Compositions</button>
+      </div>
+      <p class="filter-status" role="status" aria-live="polite"></p>
+      <ul class="works-grid">
+        <li class="work work-tall" id="oeuvre-femme-col-bleu" data-category="portraits">
+          <figure>
+            <a class="work-link" href="../images/oeuvres/femme-col-bleu-1000.webp" data-title="Femme au col bleu" data-num="N° 01" data-cat="Portrait" data-alt="Portrait de femme au visage allongé, cheveux noirs, col blanc et vêtement bleu sur un fond terre de Sienne.">
+              <img src="../images/oeuvres/femme-col-bleu-640.webp" width="640" height="853" alt="Portrait de femme au visage allongé, cheveux noirs, col blanc et vêtement bleu sur un fond terre de Sienne.">
+              <span class="work-zoom">Agrandir<span class="visually-hidden"> l'œuvre Femme au col bleu</span></span>
+            </a>
+            <figcaption class="work-cartel">
+              <span class="cartel-num">N° 01</span>
+              <h3 class="work-title">Femme au col bleu</h3>
+              <p class="work-meta">Portrait, huile sur toile</p>
+              <a class="link-arrow" href="mailto:dedal@gmail.com?subject=Demande%20d%27information%20%3A%20Femme%20au%20col%20bleu">Demander des informations<span class="visually-hidden"> sur Femme au col bleu</span></a>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="work work-wide" id="oeuvre-village-rouge" data-category="paysages">
+          <figure>
+            <a class="work-link" href="../images/oeuvres/village-rouge-1000.webp" data-title="Le Village rouge" data-num="N° 02" data-cat="Paysage" data-alt="Paysage de collines vertes et brunes, maisons rouges aux toits penchés, grand arbre sombre, ciel bleu pâle.">
+              <img src="../images/oeuvres/village-rouge-640.webp" width="640" height="512" alt="Paysage de collines vertes et brunes, maisons rouges aux toits penchés, grand arbre sombre, ciel bleu pâle.">
+              <span class="work-zoom">Agrandir<span class="visually-hidden"> l'œuvre Le Village rouge</span></span>
+            </a>
+            <figcaption class="work-cartel">
+              <span class="cartel-num">N° 02</span>
+              <h3 class="work-title">Le Village rouge</h3>
+              <p class="work-meta">Paysage, huile sur toile</p>
+              <a class="link-arrow" href="mailto:dedal@gmail.com?subject=Demande%20d%27information%20%3A%20Le%20Village%20rouge">Demander des informations<span class="visually-hidden"> sur Le Village rouge</span></a>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="work work-std" id="oeuvre-bouquet-vermillon" data-category="natures-mortes">
+          <figure>
+            <a class="work-link" href="../images/oeuvres/bouquet-vermillon-1000.webp" data-title="Bouquet sur fond vermillon" data-num="N° 03" data-cat="Nature morte" data-alt="Bouquet de fleurs jaunes, roses, bleues et blanches dans un vase blanc, sur un fond rouge vermillon.">
+              <img src="../images/oeuvres/bouquet-vermillon-640.webp" width="640" height="800" alt="Bouquet de fleurs jaunes, roses, bleues et blanches dans un vase blanc, sur un fond rouge vermillon." loading="lazy" decoding="async">
+              <span class="work-zoom">Agrandir<span class="visually-hidden"> l'œuvre Bouquet sur fond vermillon</span></span>
+            </a>
+            <figcaption class="work-cartel">
+              <span class="cartel-num">N° 03</span>
+              <h3 class="work-title">Bouquet sur fond vermillon</h3>
+              <p class="work-meta">Nature morte, huile sur toile</p>
+              <a class="link-arrow" href="mailto:dedal@gmail.com?subject=Demande%20d%27information%20%3A%20Bouquet%20sur%20fond%20vermillon">Demander des informations<span class="visually-hidden"> sur Bouquet sur fond vermillon</span></a>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="work work-std" id="oeuvre-nuit-sur-les-toits" data-category="compositions">
+          <figure>
+            <a class="work-link" href="../images/oeuvres/nuit-sur-les-toits-1000.webp" data-title="Nuit sur les toits" data-num="N° 04" data-cat="Composition" data-alt="Nuit bleu profond : une figure vêtue de rouge flotte au dessus de maisons colorées, sous une lune jaune.">
+              <img src="../images/oeuvres/nuit-sur-les-toits-640.webp" width="640" height="800" alt="Nuit bleu profond : une figure vêtue de rouge flotte au dessus de maisons colorées, sous une lune jaune." loading="lazy" decoding="async">
+              <span class="work-zoom">Agrandir<span class="visually-hidden"> l'œuvre Nuit sur les toits</span></span>
+            </a>
+            <figcaption class="work-cartel">
+              <span class="cartel-num">N° 04</span>
+              <h3 class="work-title">Nuit sur les toits</h3>
+              <p class="work-meta">Composition, huile sur toile</p>
+              <a class="link-arrow" href="mailto:dedal@gmail.com?subject=Demande%20d%27information%20%3A%20Nuit%20sur%20les%20toits">Demander des informations<span class="visually-hidden"> sur Nuit sur les toits</span></a>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="work work-wide" id="oeuvre-les-platanes" data-category="paysages">
+          <figure>
+            <a class="work-link" href="../images/oeuvres/les-platanes-1000.webp" data-title="Les Platanes" data-num="N° 05" data-cat="Paysage" data-alt="Allée de quatre platanes aux feuillages verts, chemin clair sur une terre ocre, ciel jaune.">
+              <img src="../images/oeuvres/les-platanes-640.webp" width="640" height="512" alt="Allée de quatre platanes aux feuillages verts, chemin clair sur une terre ocre, ciel jaune." loading="lazy" decoding="async">
+              <span class="work-zoom">Agrandir<span class="visually-hidden"> l'œuvre Les Platanes</span></span>
+            </a>
+            <figcaption class="work-cartel">
+              <span class="cartel-num">N° 05</span>
+              <h3 class="work-title">Les Platanes</h3>
+              <p class="work-meta">Paysage, huile sur toile</p>
+              <a class="link-arrow" href="mailto:dedal@gmail.com?subject=Demande%20d%27information%20%3A%20Les%20Platanes">Demander des informations<span class="visually-hidden"> sur Les Platanes</span></a>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="work work-std" id="oeuvre-fenetre-ouverte" data-category="natures-mortes">
+          <figure>
+            <a class="work-link" href="../images/oeuvres/fenetre-ouverte-1000.webp" data-title="La Fenêtre ouverte" data-num="N° 06" data-cat="Nature morte" data-alt="Intérieur : fenêtre ouverte sur le ciel et la mer, coupe de fruits sur une table rouge.">
+              <img src="../images/oeuvres/fenetre-ouverte-640.webp" width="640" height="800" alt="Intérieur : fenêtre ouverte sur le ciel et la mer, coupe de fruits sur une table rouge." loading="lazy" decoding="async">
+              <span class="work-zoom">Agrandir<span class="visually-hidden"> l'œuvre La Fenêtre ouverte</span></span>
+            </a>
+            <figcaption class="work-cartel">
+              <span class="cartel-num">N° 06</span>
+              <h3 class="work-title">La Fenêtre ouverte</h3>
+              <p class="work-meta">Nature morte, huile sur toile</p>
+              <a class="link-arrow" href="mailto:dedal@gmail.com?subject=Demande%20d%27information%20%3A%20La%20Fen%C3%AAtre%20ouverte">Demander des informations<span class="visually-hidden"> sur La Fenêtre ouverte</span></a>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="work work-std" id="oeuvre-composition-jaune" data-category="compositions">
+          <figure>
+            <a class="work-link" href="../images/oeuvres/composition-jaune-1000.webp" data-title="Composition jaune" data-num="N° 07" data-cat="Composition" data-alt="Composition abstraite de formes rouges, noires, vertes et orangées sur un fond jaune intense.">
+              <img src="../images/oeuvres/composition-jaune-640.webp" width="640" height="640" alt="Composition abstraite de formes rouges, noires, vertes et orangées sur un fond jaune intense." loading="lazy" decoding="async">
+              <span class="work-zoom">Agrandir<span class="visually-hidden"> l'œuvre Composition jaune</span></span>
+            </a>
+            <figcaption class="work-cartel">
+              <span class="cartel-num">N° 07</span>
+              <h3 class="work-title">Composition jaune</h3>
+              <p class="work-meta">Composition, huile sur toile</p>
+              <a class="link-arrow" href="mailto:dedal@gmail.com?subject=Demande%20d%27information%20%3A%20Composition%20jaune">Demander des informations<span class="visually-hidden"> sur Composition jaune</span></a>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="work work-wide" id="oeuvre-le-pont" data-category="paysages">
+          <figure>
+            <a class="work-link" href="../images/oeuvres/le-pont-1000.webp" data-title="Les Quais au petit matin" data-num="N° 08" data-cat="Paysage" data-alt="Bord de fleuve au petit matin : quai ocre, piliers colorés et reflets bleus sur l'eau.">
+              <img src="../images/oeuvres/le-pont-640.webp" width="640" height="480" alt="Bord de fleuve au petit matin : quai ocre, piliers colorés et reflets bleus sur l'eau." loading="lazy" decoding="async">
+              <span class="work-zoom">Agrandir<span class="visually-hidden"> l'œuvre Les Quais au petit matin</span></span>
+            </a>
+            <figcaption class="work-cartel">
+              <span class="cartel-num">N° 08</span>
+              <h3 class="work-title">Les Quais au petit matin</h3>
+              <p class="work-meta">Paysage, huile sur toile</p>
+              <a class="link-arrow" href="mailto:dedal@gmail.com?subject=Demande%20d%27information%20%3A%20Les%20Quais%20au%20petit%20matin">Demander des informations<span class="visually-hidden"> sur Les Quais au petit matin</span></a>
+            </figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <section class="acquire section" aria-labelledby="titre-acquerir">
+      <div class="acquire-grid">
+        <div class="reveal">
+          <p class="eyebrow">Acquérir une œuvre</p>
+          <h2 id="titre-acquerir">Comment se passe une acquisition ?</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><h3>Repérer</h3><p>Parcourez le catalogue et notez le numéro de l'œuvre qui vous intéresse.</p></li>
+          <li class="step reveal"><h3>Demander</h3><p>Écrivez à la galerie grâce au lien placé sous chaque œuvre : le sujet du mail est déjà rempli.</p></li>
+          <li class="step reveal"><h3>Rencontrer</h3><p>Venez voir la toile au 10 rue de la République et échangez avec Paul Dechewsky.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-inner">
+      <img class="viewer-img" src="../images/oeuvres/femme-col-bleu-1000.webp" width="1000" height="1333" alt="" loading="lazy">
+      <div class="viewer-cartel">
+        <p class="cartel-num viewer-num"></p>
+        <h2 class="viewer-title" id="viewer-title">Œuvre</h2>
+        <p class="viewer-meta"></p>
+        <p class="viewer-note">Visuel d'illustration de la maquette.</p>
+        <button type="button" class="btn btn-ghost viewer-close">Fermer</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="../images/logo.svg" alt="" width="48" height="48" loading="lazy">
+        <p class="footer-name">Dedal des Couleurs</p>
+        <p>Galerie d'art expressionniste</p>
+      </div>
+      <address class="footer-contact">
+        <p>10 rue de la République<br>75000 Paris</p>
+        <p>Téléphone : <a href="tel:+33163458556">01 63 45 85 56</a><br>Fax : 01 63 45 78 52</p>
+        <p><a href="mailto:dedal@gmail.com">dedal@gmail.com</a></p>
+      </address>
+      <nav class="footer-nav" aria-label="Plan du site">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="galerie.html">La galerie</a></li>
+          <li><a href="oeuvres.html">Les œuvres</a></li>
+          <li><a href="inscription.html">Inscription</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-note">Projet universitaire de publication web, Université Côte d'Azur. Galerie et contenus fictifs ; visuels d'œuvres créés pour la maquette.</p>
+  </footer>
+</body>
+</html>
