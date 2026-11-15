@@ -1,12 +1,9 @@
-/* DEDAL DES COULEURS : interactions du site
-   Aucune dépendance externe. Le site reste utilisable sans JavaScript. */
 (function () {
   'use strict';
 
   var root = document.documentElement;
   root.classList.add('js');
 
-  /* ---------- 1. Menu mobile ---------- */
   var toggle = document.querySelector('.menu-toggle');
   var nav = document.getElementById('menu-principal');
 
@@ -39,7 +36,6 @@
     });
   }
 
-  /* ---------- 2. Apparition progressive des blocs ---------- */
   var reveals = document.querySelectorAll('.reveal');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -57,7 +53,6 @@
     reveals.forEach(function (el) { io.observe(el); });
   }
 
-  /* ---------- 3. Filtres du catalogue ---------- */
   var filterBar = document.querySelector('.filters');
   if (filterBar) {
     var buttons = filterBar.querySelectorAll('.filter');
@@ -86,7 +81,6 @@
     });
   }
 
-  /* ---------- 4. Visionneuse d'œuvre (élément dialog natif) ---------- */
   var viewer = document.getElementById('viewer');
   if (viewer && typeof viewer.showModal === 'function') {
     var vImg = viewer.querySelector('.viewer-img');
@@ -124,14 +118,12 @@
     });
   }
 
-  /* ---------- 5. Formulaire d'inscription (démonstration locale) ---------- */
   var form = document.getElementById('signup-form');
   if (form) {
     var summary = document.getElementById('form-errors');
     var summaryList = summary.querySelector('ul');
     var success = document.getElementById('form-success');
     var resetBtn = document.getElementById('form-reset');
-    /* Format courant : partie locale, @, domaine avec au moins un point */
     var emailPattern = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/;
 
     var rules = [
@@ -169,7 +161,6 @@
       return msg;
     }
 
-    /* Vérification à la sortie d'un champ déjà signalé, pour ne pas gêner la saisie */
     rules.forEach(function (rule) {
       var input = document.getElementById(rule.id);
       input.addEventListener('blur', function () {
@@ -205,7 +196,6 @@
         return;
       }
 
-      /* Toutes les vérifications passent : rien n'est enregistré ni envoyé */
       summary.hidden = true;
       form.reset();
       form.hidden = true;

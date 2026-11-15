@@ -1,4 +1,3 @@
-"""Generateur d'illustrations picturales originales (huile simulee) pour la maquette."""
 import math, random, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
@@ -53,18 +52,17 @@ def paint(target, seed, passes=((46, 2600), (28, 6000), (16, 12000), (8, 16000),
             a = random.randint(150, 235)
             width = max(2, int(size * random.uniform(.5, 1.0)))
             d.line(pts, fill=col + (a,), width=width, joint='curve')
-            # reflet de matiere
+
             if size > 6 and random.random() < .25:
                 hl = tuple(min(255, v + 28) for v in col)
                 d.line(pts[:3], fill=hl + (90,), width=max(1, width // 3))
     img = canvas.convert('RGB')
-    # grain de toile
+
     n = (np.random.default_rng(seed).normal(0, 7, (h, w, 1))).astype('float32')
     weave = (np.sin(np.arange(w) * 1.9)[None, :, None] * np.sin(np.arange(h) * 1.9)[:, None, None]) * 4
     a = np.clip(np.asarray(img).astype('float32') + n + weave, 0, 255).astype('uint8')
     return Image.fromarray(a)
 
-# ---------- compositions ----------
 def comp_village(w, h, s):
     im = Image.new('RGB', (w, h), hexc('#3d6f8a')); d = ImageDraw.Draw(im)
     d.rectangle([0, 0, w, h * .35], fill=hexc('#7fa6b5'))

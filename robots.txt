@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Après publication, ajouter la ligne suivante avec l adresse réelle du site :
 Sitemap: https://slump-js.github.io/dedal-des-couleurs/sitemap.xml

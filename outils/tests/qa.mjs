@@ -9,7 +9,6 @@ const PAGES = ['index.html', 'pages/galerie.html', 'pages/oeuvres.html', 'pages/
 const log = [];
 const ok = (name, cond, detail = '') => { log.push(`${cond ? 'OK   ' : 'ECHEC'} ${name}${detail ? ' : ' + detail : ''}`); };
 
-// 1. Débordement horizontal, erreurs console, images, polices
 for (const w of [320, 360, 375, 414, 768, 1024, 1280, 1440, 1920]) {
   const ctx = await browser.newContext({ viewport: { width: w, height: 800 } });
   const page = await ctx.newPage();
@@ -35,7 +34,6 @@ for (const w of [320, 360, 375, 414, 768, 1024, 1280, 1440, 1920]) {
   await ctx.close();
 }
 
-// 2. Liens internes
 {
   const ctx = await browser.newContext(); const page = await ctx.newPage();
   const seen = new Set(); let bad = [];
@@ -59,7 +57,6 @@ for (const w of [320, 360, 375, 414, 768, 1024, 1280, 1440, 1920]) {
   await ctx.close();
 }
 
-// 3. Accessibilité axe core (WCAG 2.0, 2.1, 2.2 A et AA) desktop et mobile
 for (const w of [1440, 375]) {
   const ctx = await browser.newContext({ viewport: { width: w, height: 900 } });
   const page = await ctx.newPage();
@@ -75,7 +72,6 @@ for (const w of [1440, 375]) {
   await ctx.close();
 }
 
-// 4. Formulaire
 {
   const ctx = await browser.newContext({ viewport: { width: 375, height: 800 } }); const page = await ctx.newPage();
   await page.goto(BASE + 'pages/inscription.html');
@@ -101,7 +97,6 @@ for (const w of [1440, 375]) {
   ok('données valides : focus sur le message', st.focus === 'form-success');
   await page.click('#form-reset');
   ok('bouton "Remplir à nouveau" fonctionne', await page.evaluate(() => !document.getElementById('signup-form').hidden && document.activeElement.id === 'nom'));
-  // clavier uniquement
   await page.goto(BASE + 'pages/inscription.html');
   await page.focus('#nom'); await page.keyboard.type('Durand'); await page.keyboard.press('Tab'); await page.keyboard.type('Paul'); await page.keyboard.press('Tab'); await page.keyboard.type('paul@exemple.com'); await page.keyboard.press('Tab');
   const f = await page.evaluate(() => document.activeElement.className); await page.keyboard.press('Enter');
@@ -109,7 +104,6 @@ for (const w of [1440, 375]) {
   await ctx.close();
 }
 
-// 5. Menu mobile, clavier, filtres, visionneuse
 {
   const ctx = await browser.newContext({ viewport: { width: 375, height: 800 } }); const page = await ctx.newPage();
   await page.goto(BASE + 'index.html');
@@ -139,7 +133,6 @@ for (const w of [1440, 375]) {
   await ctx.close();
 }
 
-// 6. Sans JavaScript
 {
   const ctx = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 375, height: 800 } }); const page = await ctx.newPage();
   for (const p of PAGES) {
@@ -150,7 +143,6 @@ for (const w of [1440, 375]) {
   await ctx.close();
 }
 
-// 7. Réduction des animations
 {
   const ctx = await browser.newContext({ reducedMotion: 'reduce' }); const page = await ctx.newPage();
   await page.goto(BASE + 'index.html');
