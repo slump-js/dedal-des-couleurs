@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js");</script>
+  <title>Inscription gratuite aux informations de la galerie | Dedal des Couleurs</title>
+  <meta name="description" content="Inscrivez vous gratuitement pour recevoir les informations de la galerie Dedal des Couleurs : nouvelles œuvres et expositions à Paris.">
+  <meta name="theme-color" content="#F3EEE4">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Dedal des Couleurs">
+  <meta property="og:title" content="Inscription gratuite | Dedal des Couleurs">
+  <meta property="og:description" content="Recevez les nouvelles de la galerie : œuvres et expositions.">
+  <meta property="og:image" content="https://sabry.github.io/dedal-des-couleurs/images/partage-dedal.jpg">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body class="page-inscription">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="Dedal des Couleurs, retour à l'accueil">
+        <img src="../images/logo.svg" alt="" width="40" height="40">
+        <span class="brand-name">Dedal <em>des Couleurs</em></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-toggle-bars" aria-hidden="true"></span>
+        <span class="menu-toggle-label">Menu</span>
+      </button>
+      <nav class="main-nav" id="menu-principal" aria-label="Navigation principale">
+        <ul>
+          <li><a href="../index.html"><span class="nav-num" aria-hidden="true">01</span>Accueil</a></li>
+          <li><a href="galerie.html"><span class="nav-num" aria-hidden="true">02</span>La galerie</a></li>
+          <li><a href="oeuvres.html"><span class="nav-num" aria-hidden="true">03</span>Les œuvres</a></li>
+          <li><a href="inscription.html" class="nav-cta" aria-current="page"><span class="nav-num" aria-hidden="true">04</span>Inscription</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="signup">
+    <div class="signup-intro">
+      <p class="page-num" aria-hidden="true">04</p>
+      <p class="kicker">Liste d'information</p>
+      <h1 class="page-title">Recevez les nouvelles de la galerie</h1>
+      <p class="page-lead">Une inscription gratuite pour être informé des nouvelles œuvres et des expositions préparées par Dedal des Couleurs.</p>
+      <ul class="signup-promises">
+        <li><span class="promise-mark" aria-hidden="true"></span>Gratuit et sans engagement</li>
+        <li><span class="promise-mark" aria-hidden="true"></span>Trois informations seulement : nom, prénom, adresse mail</li>
+        <li><span class="promise-mark" aria-hidden="true"></span>Pour les particuliers, les artistes et les professionnels</li>
+      </ul>
+      <figure class="signup-figure">
+        <img src="../images/oeuvres/composition-jaune-640.webp" width="640" height="640" alt="Composition abstraite de formes rouges, noires, vertes et orangées sur fond jaune." loading="lazy" decoding="async">
+      </figure>
+    </div>
+
+    <section class="signup-panel" aria-labelledby="titre-formulaire">
+      <h2 id="titre-formulaire">Formulaire d'inscription</h2>
+      <p class="form-hint">Tous les champs sont obligatoires.</p>
+
+      <div class="form-errors" id="form-errors" tabindex="-1" hidden>
+        <p class="form-errors-title">Le formulaire contient des erreurs :</p>
+        <ul></ul>
+      </div>
+
+      <form class="signup-form" id="signup-form" method="get">
+        <div class="field">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" autocomplete="family-name" required aria-describedby="nom-erreur" maxlength="80">
+          <p class="field-error" id="nom-erreur" hidden></p>
+        </div>
+        <div class="field">
+          <label for="prenom">Prénom</label>
+          <input type="text" id="prenom" name="prenom" autocomplete="given-name" required aria-describedby="prenom-erreur" maxlength="80">
+          <p class="field-error" id="prenom-erreur" hidden></p>
+        </div>
+        <div class="field">
+          <label for="email">Adresse mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-aide email-erreur" maxlength="120" spellcheck="false">
+          <p class="field-help" id="email-aide">Exemple : prenom.nom@exemple.fr</p>
+          <p class="field-error" id="email-erreur" hidden></p>
+        </div>
+        <button type="submit" class="btn btn-primary btn-submit">Envoyer mon inscription</button>
+      </form>
+
+      <div class="form-success" id="form-success" tabindex="-1" hidden>
+        <p class="form-success-title">Vérification réussie</p>
+        <p>Les champs sont correctement remplis. Ce formulaire est une démonstration : <strong>aucune donnée n'a été enregistrée ni transmise</strong>, et aucune inscription n'a été créée.</p>
+        <button type="button" class="btn btn-ghost" id="form-reset">Remplir à nouveau</button>
+      </div>
+
+      <p class="form-legal">Démonstration réalisée pour un projet universitaire : les informations saisies restent dans votre navigateur et ne sont ni conservées ni envoyées.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="../images/logo.svg" alt="" width="48" height="48" loading="lazy">
+        <p class="footer-name">Dedal des Couleurs</p>
+        <p>Galerie d'art expressionniste</p>
+      </div>
+      <address class="footer-contact">
+        <p>10 rue de la République<br>75000 Paris</p>
+        <p>Téléphone : <a href="tel:+33163458556">01 63 45 85 56</a><br>Fax : 01 63 45 78 52</p>
+        <p><a href="mailto:dedal@gmail.com">dedal@gmail.com</a></p>
+      </address>
+      <nav class="footer-nav" aria-label="Plan du site">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="galerie.html">La galerie</a></li>
+          <li><a href="oeuvres.html">Les œuvres</a></li>
+          <li><a href="inscription.html">Inscription</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-note">Projet universitaire de publication web, Université Côte d'Azur. Galerie et contenus fictifs ; visuels d'œuvres créés pour la maquette.</p>
+  </footer>
+</body>
+</html>
