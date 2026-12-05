@@ -1019,9 +1019,9 @@ main {
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;
-  opacity: 0;
+  opacity: 0; visibility: hidden;
   transform: translateY(6px);
-  transition: opacity .3s, transform .3s var(--ease);
+  transition: opacity .3s, transform .3s var(--ease), visibility .3s;
 }
 
 .work-link:hover img,
@@ -1031,7 +1031,7 @@ main {
 
 .work-link:hover .work-zoom,
 .work-link:focus-visible .work-zoom {
-  opacity: 1;
+  opacity: 1; visibility: visible;
   transform: none;
 }
 
