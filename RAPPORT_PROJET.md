@@ -17,9 +17,8 @@ Commanditaire fictif : Paul Dechewsky, galerie Dedal des Couleurs, 10 rue de la 
 | Conception | Benchmark UX, charte graphique, maquettes mobile et desktop, composants et interactions sous Figma |
 | Publication | Site en ligne, dépôt GitHub avec plusieurs commits |
 | Échéances | 18 octobre : étude graphique ; 15 novembre : GitHub ; 6 décembre : site en ligne et rapport de performance et référencement |
-| Organisation | Équipe de 2 à 4 personnes, QCM individuel en fin de module |
+| Organisation | Travail réalisé seul, QCM individuel en fin de module |
 
-La matrice détaillée se trouve dans `MATRICE_CONFORMITE.md`.
 
 ## 2. Publics, besoins et parcours
 
@@ -69,12 +68,12 @@ Le slogan « Entrez dans le labyrinthe de la couleur. » relie le nom de la gale
 | Choix | Raison |
 |---|---|
 | HTML5 et CSS3 sans framework | Conforme au cahier des charges, facile à relire et à expliquer |
-| Un seul fichier CSS organisé en 20 sections commentées | Une seule requête, lecture guidée du code |
+| Un seul fichier CSS organisé par sections | Une seule requête, code facile à relire |
 | JavaScript léger (un fichier, sans bibliothèque) | Seulement pour ce que le CSS ne sait pas faire : menu mobile, filtres, visionneuse, contrôle du formulaire, apparition au défilement |
 | Le site fonctionne sans JavaScript | La navigation reste visible, les images s'ouvrent dans une nouvelle page, le formulaire utilise la validation native du navigateur |
 | Polices hébergées localement | Pas d'appel à Google, meilleure performance et respect de la vie privée |
 | Images WebP en 2 tailles (640 et 1000 px) avec `srcset`, dimensions déclarées, chargement différé | Performance et absence de décalage de mise en page |
-| Visuels d'œuvres générés par programme (`outils/generer_oeuvres.py`) | Aucun problème de droits ; style cohérent avec l'expressionnisme ; signalés comme illustrations |
+| Visuels d'œuvres créés pour le projet | Aucun problème de droits ; style cohérent avec l'expressionnisme ; signalés comme illustrations |
 | Élément `dialog` natif pour la visionneuse | Gestion du focus et de la touche Échap par le navigateur |
 
 ## 7. Responsive
