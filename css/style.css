@@ -746,7 +746,7 @@ main {
   font-weight: 300;
   line-height: .8;
   color: var(--vermillon);
-  animation: fade-in 1s var(--ease) both;
+  animation: line-up 1s var(--ease) both;
 }
 
 .page-title {
